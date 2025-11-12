@@ -1,0 +1,7 @@
+crewai>=0.48
+crewai[tools]
+crewai[google-genai]
+langchain-google-genai
+python-dotenv
+pypdf
+gradio

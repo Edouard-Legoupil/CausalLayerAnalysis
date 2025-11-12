@@ -507,34 +507,46 @@ body {{
 """
 
 with gr.Blocks(css=GRADIO_CSS) as demo:
-    gr.Markdown(
+
+    with gr.Row():
+        gr.Markdown(
         """
         # Humanitarian Causal Layered Analysis & Viral Content Generator
 
         This application leverages an Ai agentic system to performs a [Causal Layered Analysis](https://en.wikipedia.org/wiki/Causal_layered_analysis) of humanitarian documents. It aims to identify governing metaphors and reframe them into dignity-centered narratives.
-        
-         
-        ## How it works:
-        1. **Upload a PDF document** containing humanitarian policy or communication
-        2. The system analyzes the document through four analytical lenses:
-           - **Litany**: Surface-level narratives and calls to action
-           - **Systems**: Policies, institutions, and resource flows
-           - **Worldviews**: Underlying paradigms and ideologies
-           - **Myths & Metaphors**: Fundamental narratives shaping understanding
-        3. The system generates alternative metaphors and operationalizes them into actionable policy suggestions
-        4. Finally, it creates a storytelling framework for modern media platforms
-        
-        ## Outputs:
-        - A structured analysis of the document's humanitarian communication
-        - Alternative metaphors that center human dignity
-        - Viral content frameworks for modern media platforms
+                """
+        )
 
-        ## Referencees:
+    with gr.Row():        
+        with gr.Column(): 
+            gr.Markdown(
+            """
+            ## How it works:
+            1. **Upload a PDF document** containing humanitarian policy or communication
+            2. The system analyzes the document through four analytical lenses:
+            - **Litany**: Surface-level narratives and calls to action
+            - **Systems**: Policies, institutions, and resource flows
+            - **Worldviews**: Underlying paradigms and ideologies
+            - **Myths & Metaphors**: Fundamental narratives shaping understanding
+            3. The system generates alternative metaphors and operationalizes them into actionable policy suggestions
+            4. Finally, it creates a storytelling framework for modern media platforms
+            """
+            )
 
-        If you detect an issue or have ideas please post an [issue here](https://github.com/Edouard-Legoupil/CausalLayerAnalysis/issues/new) or [contact the developper](mailto:legoupil@unhcr.org)
-        
-        """
-    )
+        with gr.Column():
+            gr.Markdown(
+            """
+            ## Outputs:
+            - A structured analysis of the document's humanitarian communication
+            - Alternative metaphors that center human dignity
+            - Viral content frameworks for modern media platforms
+
+            ## References:
+
+            If you detect an issue or have ideas please post an [issue here](https://github.com/Edouard-Legoupil/CausalLayerAnalysis/issues/new) or [contact the developper](mailto:legoupil@unhcr.org)
+            
+            """
+            )
 
     with gr.Row():
         with gr.Column():
